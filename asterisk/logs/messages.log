@@ -1,0 +1,254 @@
+[Jun  5 18:16:26] Asterisk 22.9.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2026-06-03 09:34:55 UTC
+[Jun  5 18:16:26] NOTICE[1] loader.c: 339 modules will be loaded.
+[Jun  5 18:16:26] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database user found, using 'asterisk' as default.
+[Jun  5 18:16:26] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database password found, using 'asterisk' as default.
+[Jun  5 18:16:26] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database host found, using localhost via socket.
+[Jun  5 18:16:26] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database name found, using 'asterisk' as default.
+[Jun  5 18:16:26] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database port found, using 5432 as default.
+[Jun  5 18:16:26] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database socket found, using '/tmp/.s.PGSQL.5432' as default.
+[Jun  5 18:16:26] ERROR[1] res_config_pgsql.c: PostgreSQL RealTime: Failed to connect database asterisk on : 
+[Jun  5 18:16:26] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: Couldn't establish connection. Check debug.
+[Jun  5 18:16:26] NOTICE[1] res_config_ldap.c: No directory user found, anonymous binding as default.
+[Jun  5 18:16:26] ERROR[1] res_config_ldap.c: No directory URL or host found.
+[Jun  5 18:16:26] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Jun  5 18:16:26] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Jun  5 18:16:26] NOTICE[1] indications.c: Default country for indication tones: us
+[Jun  5 18:16:26] NOTICE[1] indications.c: Setting default indication country to 'us'
+[Jun  5 18:16:26] WARNING[1] res_phoneprov.c: Unable to find a valid server address or name.
+[Jun  5 18:16:26] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Jun  5 18:16:26] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Jun  5 18:16:26] NOTICE[1] confbridge/conf_config_parser.c: Adding default_menu menu to app_confbridge
+[Jun  5 18:16:26] WARNING[1] cel_pgsql.c: CEL pgsql config file missing global section.
+[Jun  5 18:16:26] NOTICE[1] cdr_pgsql.c: cdr_pgsql configuration contains no global section, skipping module load.
+[Jun  5 18:16:26] NOTICE[1] cdrel_custom/config.c: cdr_sqlite3_custom.conf: Loaded 0 configs
+[Jun  5 18:16:26] NOTICE[1] cdrel_custom/config.c: cel_custom.conf: Loaded 0 configs
+[Jun  5 18:16:26] NOTICE[1] cdrel_custom/config.c: cdr_custom.conf: Loaded 0 configs
+[Jun  5 18:16:26] WARNING[1] config.c: parse error: No category context for line 64 of /etc/asterisk/cel_sqlite3_custom.conf
+[Jun  5 18:16:26] ERROR[1] cdrel_custom/config.c: Unable to load cel_sqlite3_custom.conf. Not logging CELs to custom database
+[Jun  5 18:16:26] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 196-196: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 18:16:26] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 209-209: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 18:16:26] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 328-328: macro call to ael-std-exten-ael cannot be found in the AEL code!
+[Jun  5 18:16:26] WARNING[1] loader.c: Some non-required modules failed to load.
+[Jun  5 18:16:26] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Jun  5 18:16:26] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Jun  5 18:16:26] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Jun  5 18:16:26] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Jun  5 18:16:26] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Jun  5 18:16:26] ERROR[1] loader.c: cel_custom declined to load.
+[Jun  5 18:16:26] ERROR[1] loader.c: cdr_custom declined to load.
+[Jun  5 18:16:26] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Jun  5 18:16:26] WARNING[35] pbx_config.c: users.conf is deprecated and will be removed in a future version of Asterisk
+[Jun  5 18:16:52] ERROR[53] cdr_csv.c: Unable to open file /var/log/asterisk//cdr-csv//Master.csv : No such file or directory
+[Jun  5 18:16:52] WARNING[53] cdr_csv.c: Unable to write CSV record to master '/var/log/asterisk//cdr-csv//Master.csv' : No such file or directory
+[Jun  5 18:20:17] Asterisk 22.9.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2026-06-03 09:34:55 UTC
+[Jun  5 18:20:17] NOTICE[1] loader.c: 339 modules will be loaded.
+[Jun  5 18:20:18] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database user found, using 'asterisk' as default.
+[Jun  5 18:20:18] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database password found, using 'asterisk' as default.
+[Jun  5 18:20:18] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database host found, using localhost via socket.
+[Jun  5 18:20:18] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database name found, using 'asterisk' as default.
+[Jun  5 18:20:18] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database port found, using 5432 as default.
+[Jun  5 18:20:18] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database socket found, using '/tmp/.s.PGSQL.5432' as default.
+[Jun  5 18:20:18] ERROR[1] res_config_pgsql.c: PostgreSQL RealTime: Failed to connect database asterisk on : 
+[Jun  5 18:20:18] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: Couldn't establish connection. Check debug.
+[Jun  5 18:20:18] NOTICE[1] res_config_ldap.c: No directory user found, anonymous binding as default.
+[Jun  5 18:20:18] ERROR[1] res_config_ldap.c: No directory URL or host found.
+[Jun  5 18:20:18] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Jun  5 18:20:18] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Jun  5 18:20:18] NOTICE[1] indications.c: Default country for indication tones: us
+[Jun  5 18:20:18] NOTICE[1] indications.c: Setting default indication country to 'us'
+[Jun  5 18:20:18] WARNING[1] res_phoneprov.c: Unable to find a valid server address or name.
+[Jun  5 18:20:18] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Jun  5 18:20:18] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Jun  5 18:20:18] NOTICE[1] confbridge/conf_config_parser.c: Adding default_menu menu to app_confbridge
+[Jun  5 18:20:18] WARNING[1] cel_pgsql.c: CEL pgsql config file missing global section.
+[Jun  5 18:20:18] NOTICE[1] cdr_pgsql.c: cdr_pgsql configuration contains no global section, skipping module load.
+[Jun  5 18:20:18] NOTICE[1] cdrel_custom/config.c: cdr_sqlite3_custom.conf: Loaded 0 configs
+[Jun  5 18:20:18] NOTICE[1] cdrel_custom/config.c: cel_custom.conf: Loaded 0 configs
+[Jun  5 18:20:18] NOTICE[1] cdrel_custom/config.c: cdr_custom.conf: Loaded 0 configs
+[Jun  5 18:20:18] WARNING[1] config.c: parse error: No category context for line 64 of /etc/asterisk/cel_sqlite3_custom.conf
+[Jun  5 18:20:18] ERROR[1] cdrel_custom/config.c: Unable to load cel_sqlite3_custom.conf. Not logging CELs to custom database
+[Jun  5 18:20:19] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 196-196: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 18:20:19] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 209-209: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 18:20:19] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 328-328: macro call to ael-std-exten-ael cannot be found in the AEL code!
+[Jun  5 18:20:19] WARNING[1] loader.c: Some non-required modules failed to load.
+[Jun  5 18:20:19] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Jun  5 18:20:19] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Jun  5 18:20:19] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Jun  5 18:20:19] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Jun  5 18:20:19] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Jun  5 18:20:19] ERROR[1] loader.c: cel_custom declined to load.
+[Jun  5 18:20:19] ERROR[1] loader.c: cdr_custom declined to load.
+[Jun  5 18:20:19] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Jun  5 18:20:19] WARNING[35] pbx_config.c: users.conf is deprecated and will be removed in a future version of Asterisk
+[Jun  5 18:20:56] Asterisk 22.9.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2026-06-03 09:34:55 UTC
+[Jun  5 18:20:56] NOTICE[1] loader.c: 339 modules will be loaded.
+[Jun  5 18:20:56] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database user found, using 'asterisk' as default.
+[Jun  5 18:20:56] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database password found, using 'asterisk' as default.
+[Jun  5 18:20:56] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database host found, using localhost via socket.
+[Jun  5 18:20:56] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database name found, using 'asterisk' as default.
+[Jun  5 18:20:56] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database port found, using 5432 as default.
+[Jun  5 18:20:56] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database socket found, using '/tmp/.s.PGSQL.5432' as default.
+[Jun  5 18:20:56] ERROR[1] res_config_pgsql.c: PostgreSQL RealTime: Failed to connect database asterisk on : 
+[Jun  5 18:20:56] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: Couldn't establish connection. Check debug.
+[Jun  5 18:20:56] NOTICE[1] res_config_ldap.c: No directory user found, anonymous binding as default.
+[Jun  5 18:20:56] ERROR[1] res_config_ldap.c: No directory URL or host found.
+[Jun  5 18:20:56] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Jun  5 18:20:56] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Jun  5 18:20:56] NOTICE[1] indications.c: Default country for indication tones: us
+[Jun  5 18:20:56] NOTICE[1] indications.c: Setting default indication country to 'us'
+[Jun  5 18:20:56] WARNING[1] res_phoneprov.c: Unable to find a valid server address or name.
+[Jun  5 18:20:56] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Jun  5 18:20:56] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Jun  5 18:20:56] NOTICE[1] confbridge/conf_config_parser.c: Adding default_menu menu to app_confbridge
+[Jun  5 18:20:56] WARNING[1] cel_pgsql.c: CEL pgsql config file missing global section.
+[Jun  5 18:20:56] NOTICE[1] cdr_pgsql.c: cdr_pgsql configuration contains no global section, skipping module load.
+[Jun  5 18:20:56] NOTICE[1] cdrel_custom/config.c: cdr_sqlite3_custom.conf: Loaded 0 configs
+[Jun  5 18:20:56] NOTICE[1] cdrel_custom/config.c: cel_custom.conf: Loaded 0 configs
+[Jun  5 18:20:56] NOTICE[1] cdrel_custom/config.c: cdr_custom.conf: Loaded 0 configs
+[Jun  5 18:20:56] WARNING[1] config.c: parse error: No category context for line 64 of /etc/asterisk/cel_sqlite3_custom.conf
+[Jun  5 18:20:56] ERROR[1] cdrel_custom/config.c: Unable to load cel_sqlite3_custom.conf. Not logging CELs to custom database
+[Jun  5 18:20:57] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 196-196: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 18:20:57] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 209-209: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 18:20:57] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 328-328: macro call to ael-std-exten-ael cannot be found in the AEL code!
+[Jun  5 18:20:57] WARNING[1] loader.c: Some non-required modules failed to load.
+[Jun  5 18:20:57] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Jun  5 18:20:57] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Jun  5 18:20:57] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Jun  5 18:20:57] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Jun  5 18:20:57] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Jun  5 18:20:57] ERROR[1] loader.c: cel_custom declined to load.
+[Jun  5 18:20:57] ERROR[1] loader.c: cdr_custom declined to load.
+[Jun  5 18:20:57] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Jun  5 18:20:57] WARNING[31] pbx_config.c: users.conf is deprecated and will be removed in a future version of Asterisk
+[Jun  5 18:21:36] NOTICE[53] sorcery.c: Type 'system' is not reloadable, maintaining previous values
+[Jun  5 18:21:48] ERROR[51] cdr_csv.c: Unable to open file /var/log/asterisk//cdr-csv//Master.csv : No such file or directory
+[Jun  5 18:21:48] WARNING[51] cdr_csv.c: Unable to write CSV record to master '/var/log/asterisk//cdr-csv//Master.csv' : No such file or directory
+[Jun  5 18:23:26] ERROR[51] cdr_csv.c: Unable to open file /var/log/asterisk//cdr-csv//Master.csv : No such file or directory
+[Jun  5 18:23:26] WARNING[51] cdr_csv.c: Unable to write CSV record to master '/var/log/asterisk//cdr-csv//Master.csv' : No such file or directory
+[Jun  5 18:25:43] NOTICE[53] res_pjsip/config_transport.c: Transport 'transport-udp' is not fully reloadable, not reloading: protocol, bind, TLS (everything but certificate and private key if filename is unchanged), TCP, ToS, or CoS options.
+[Jun  5 18:25:43] NOTICE[53] sorcery.c: Type 'system' is not reloadable, maintaining previous values
+[Jun  5 18:25:59] NOTICE[53] sorcery.c: Type 'system' is not reloadable, maintaining previous values
+[Jun  5 18:26:34] ERROR[51] cdr_csv.c: Unable to open file /var/log/asterisk//cdr-csv//Master.csv : No such file or directory
+[Jun  5 18:26:34] WARNING[51] cdr_csv.c: Unable to write CSV record to master '/var/log/asterisk//cdr-csv//Master.csv' : No such file or directory
+[Jun  5 18:26:48] ERROR[51] cdr_csv.c: Unable to open file /var/log/asterisk//cdr-csv//Master.csv : No such file or directory
+[Jun  5 18:26:48] WARNING[51] cdr_csv.c: Unable to write CSV record to master '/var/log/asterisk//cdr-csv//Master.csv' : No such file or directory
+[Jun  5 18:33:53] Asterisk 22.9.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2026-06-03 09:34:55 UTC
+[Jun  5 18:33:53] NOTICE[1] loader.c: 339 modules will be loaded.
+[Jun  5 18:33:53] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database user found, using 'asterisk' as default.
+[Jun  5 18:33:53] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database password found, using 'asterisk' as default.
+[Jun  5 18:33:53] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database host found, using localhost via socket.
+[Jun  5 18:33:53] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database name found, using 'asterisk' as default.
+[Jun  5 18:33:53] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database port found, using 5432 as default.
+[Jun  5 18:33:53] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database socket found, using '/tmp/.s.PGSQL.5432' as default.
+[Jun  5 18:33:53] ERROR[1] res_config_pgsql.c: PostgreSQL RealTime: Failed to connect database asterisk on : 
+[Jun  5 18:33:53] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: Couldn't establish connection. Check debug.
+[Jun  5 18:33:53] NOTICE[1] res_config_ldap.c: No directory user found, anonymous binding as default.
+[Jun  5 18:33:53] ERROR[1] res_config_ldap.c: No directory URL or host found.
+[Jun  5 18:33:53] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Jun  5 18:33:53] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Jun  5 18:33:53] NOTICE[1] indications.c: Default country for indication tones: us
+[Jun  5 18:33:53] NOTICE[1] indications.c: Setting default indication country to 'us'
+[Jun  5 18:33:53] WARNING[1] res_phoneprov.c: Unable to find a valid server address or name.
+[Jun  5 18:33:53] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Jun  5 18:33:53] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Jun  5 18:33:53] NOTICE[1] confbridge/conf_config_parser.c: Adding default_menu menu to app_confbridge
+[Jun  5 18:33:53] WARNING[1] cel_pgsql.c: CEL pgsql config file missing global section.
+[Jun  5 18:33:53] NOTICE[1] cdr_pgsql.c: cdr_pgsql configuration contains no global section, skipping module load.
+[Jun  5 18:33:53] NOTICE[1] cdrel_custom/config.c: cdr_sqlite3_custom.conf: Loaded 0 configs
+[Jun  5 18:33:53] NOTICE[1] cdrel_custom/config.c: cel_custom.conf: Loaded 0 configs
+[Jun  5 18:33:54] NOTICE[1] cdrel_custom/config.c: cdr_custom.conf: Loaded 0 configs
+[Jun  5 18:33:54] WARNING[1] config.c: parse error: No category context for line 64 of /etc/asterisk/cel_sqlite3_custom.conf
+[Jun  5 18:33:54] ERROR[1] cdrel_custom/config.c: Unable to load cel_sqlite3_custom.conf. Not logging CELs to custom database
+[Jun  5 18:33:54] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 196-196: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 18:33:54] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 209-209: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 18:33:54] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 328-328: macro call to ael-std-exten-ael cannot be found in the AEL code!
+[Jun  5 18:33:54] WARNING[1] loader.c: Some non-required modules failed to load.
+[Jun  5 18:33:54] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Jun  5 18:33:54] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Jun  5 18:33:54] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Jun  5 18:33:54] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Jun  5 18:33:54] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Jun  5 18:33:54] ERROR[1] loader.c: cel_custom declined to load.
+[Jun  5 18:33:54] ERROR[1] loader.c: cdr_custom declined to load.
+[Jun  5 18:33:54] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Jun  5 18:33:54] WARNING[26] pbx_config.c: users.conf is deprecated and will be removed in a future version of Asterisk
+[Jun  5 18:41:46] Asterisk 22.9.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2026-06-03 09:34:55 UTC
+[Jun  5 18:41:46] NOTICE[1] loader.c: 339 modules will be loaded.
+[Jun  5 18:41:46] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database user found, using 'asterisk' as default.
+[Jun  5 18:41:46] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database password found, using 'asterisk' as default.
+[Jun  5 18:41:46] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database host found, using localhost via socket.
+[Jun  5 18:41:46] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database name found, using 'asterisk' as default.
+[Jun  5 18:41:46] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database port found, using 5432 as default.
+[Jun  5 18:41:46] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database socket found, using '/tmp/.s.PGSQL.5432' as default.
+[Jun  5 18:41:46] ERROR[1] res_config_pgsql.c: PostgreSQL RealTime: Failed to connect database asterisk on : 
+[Jun  5 18:41:46] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: Couldn't establish connection. Check debug.
+[Jun  5 18:41:46] NOTICE[1] res_config_ldap.c: No directory user found, anonymous binding as default.
+[Jun  5 18:41:46] ERROR[1] res_config_ldap.c: No directory URL or host found.
+[Jun  5 18:41:46] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Jun  5 18:41:46] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Jun  5 18:41:46] NOTICE[1] indications.c: Default country for indication tones: us
+[Jun  5 18:41:46] NOTICE[1] indications.c: Setting default indication country to 'us'
+[Jun  5 18:41:46] WARNING[1] res_phoneprov.c: Unable to find a valid server address or name.
+[Jun  5 18:41:46] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Jun  5 18:41:46] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Jun  5 18:41:46] NOTICE[1] confbridge/conf_config_parser.c: Adding default_menu menu to app_confbridge
+[Jun  5 18:41:46] WARNING[1] cel_pgsql.c: CEL pgsql config file missing global section.
+[Jun  5 18:41:46] NOTICE[1] cdr_pgsql.c: cdr_pgsql configuration contains no global section, skipping module load.
+[Jun  5 18:41:46] NOTICE[1] cdrel_custom/config.c: cdr_sqlite3_custom.conf: Loaded 0 configs
+[Jun  5 18:41:46] NOTICE[1] cdrel_custom/config.c: cel_custom.conf: Loaded 0 configs
+[Jun  5 18:41:46] NOTICE[1] cdrel_custom/config.c: cdr_custom.conf: Loaded 0 configs
+[Jun  5 18:41:46] WARNING[1] config.c: parse error: No category context for line 64 of /etc/asterisk/cel_sqlite3_custom.conf
+[Jun  5 18:41:46] ERROR[1] cdrel_custom/config.c: Unable to load cel_sqlite3_custom.conf. Not logging CELs to custom database
+[Jun  5 18:41:46] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 196-196: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 18:41:46] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 209-209: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 18:41:46] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 328-328: macro call to ael-std-exten-ael cannot be found in the AEL code!
+[Jun  5 18:41:47] WARNING[1] loader.c: Some non-required modules failed to load.
+[Jun  5 18:41:47] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Jun  5 18:41:47] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Jun  5 18:41:47] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Jun  5 18:41:47] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Jun  5 18:41:47] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Jun  5 18:41:47] ERROR[1] loader.c: cel_custom declined to load.
+[Jun  5 18:41:47] ERROR[1] loader.c: cdr_custom declined to load.
+[Jun  5 18:41:47] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Jun  5 18:41:47] WARNING[33] pbx_config.c: users.conf is deprecated and will be removed in a future version of Asterisk
+[Jun  5 19:06:50] Asterisk 22.9.0 built by root @ buildkitsandbox on a x86_64 running Linux on 2026-06-03 09:34:55 UTC
+[Jun  5 19:06:50] NOTICE[1] loader.c: 339 modules will be loaded.
+[Jun  5 19:06:50] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database user found, using 'asterisk' as default.
+[Jun  5 19:06:50] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database password found, using 'asterisk' as default.
+[Jun  5 19:06:50] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database host found, using localhost via socket.
+[Jun  5 19:06:50] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database name found, using 'asterisk' as default.
+[Jun  5 19:06:50] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database port found, using 5432 as default.
+[Jun  5 19:06:50] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: No database socket found, using '/tmp/.s.PGSQL.5432' as default.
+[Jun  5 19:06:50] ERROR[1] res_config_pgsql.c: PostgreSQL RealTime: Failed to connect database asterisk on : 
+[Jun  5 19:06:50] WARNING[1] res_config_pgsql.c: PostgreSQL RealTime: Couldn't establish connection. Check debug.
+[Jun  5 19:06:50] NOTICE[1] res_config_ldap.c: No directory user found, anonymous binding as default.
+[Jun  5 19:06:50] ERROR[1] res_config_ldap.c: No directory URL or host found.
+[Jun  5 19:06:50] ERROR[1] res_config_ldap.c: Cannot load LDAP RealTime driver.
+[Jun  5 19:06:50] NOTICE[1] cdr.c: CDR simple logging enabled.
+[Jun  5 19:06:50] NOTICE[1] indications.c: Default country for indication tones: us
+[Jun  5 19:06:50] NOTICE[1] indications.c: Setting default indication country to 'us'
+[Jun  5 19:06:51] WARNING[1] res_phoneprov.c: Unable to find a valid server address or name.
+[Jun  5 19:06:51] WARNING[1] res_musiconhold.c: No music on hold classes configured, disabling music on hold.
+[Jun  5 19:06:51] NOTICE[1] res_smdi.c: No SMDI interfaces are available to listen on, not starting SMDI listener.
+[Jun  5 19:06:51] NOTICE[1] confbridge/conf_config_parser.c: Adding default_menu menu to app_confbridge
+[Jun  5 19:06:51] WARNING[1] cel_pgsql.c: CEL pgsql config file missing global section.
+[Jun  5 19:06:51] NOTICE[1] cdr_pgsql.c: cdr_pgsql configuration contains no global section, skipping module load.
+[Jun  5 19:06:51] NOTICE[1] cdrel_custom/config.c: cdr_sqlite3_custom.conf: Loaded 0 configs
+[Jun  5 19:06:51] NOTICE[1] cdrel_custom/config.c: cel_custom.conf: Loaded 0 configs
+[Jun  5 19:06:51] NOTICE[1] cdrel_custom/config.c: cdr_custom.conf: Loaded 0 configs
+[Jun  5 19:06:51] WARNING[1] config.c: parse error: No category context for line 64 of /etc/asterisk/cel_sqlite3_custom.conf
+[Jun  5 19:06:51] ERROR[1] cdrel_custom/config.c: Unable to load cel_sqlite3_custom.conf. Not logging CELs to custom database
+[Jun  5 19:06:51] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 196-196: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 19:06:51] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 209-209: macro call to ael-dundi-e164 cannot be found in the AEL code!
+[Jun  5 19:06:51] WARNING[1] ael/pval.c: Warning: file /etc/asterisk/extensions.ael, line 328-328: macro call to ael-std-exten-ael cannot be found in the AEL code!
+[Jun  5 19:06:51] WARNING[1] loader.c: Some non-required modules failed to load.
+[Jun  5 19:06:51] WARNING[1] loader.c: Module 'res_adsi' has been loaded but may be removed in a future release.
+[Jun  5 19:06:51] WARNING[1] loader.c: Module 'app_getcpeid' has been loaded but may be removed in a future release.
+[Jun  5 19:06:51] WARNING[1] loader.c: Module 'app_adsiprog' has been loaded but may be removed in a future release.
+[Jun  5 19:06:52] ERROR[1] loader.c: cdr_pgsql declined to load.
+[Jun  5 19:06:52] ERROR[1] loader.c: cdr_sqlite3_custom declined to load.
+[Jun  5 19:06:52] ERROR[1] loader.c: cel_custom declined to load.
+[Jun  5 19:06:52] ERROR[1] loader.c: cdr_custom declined to load.
+[Jun  5 19:06:52] ERROR[1] loader.c: cel_sqlite3_custom declined to load.
+[Jun  5 19:06:52] WARNING[24] pbx_config.c: users.conf is deprecated and will be removed in a future version of Asterisk

@@ -1,0 +1,19 @@
+version: "3.8"
+
+services:
+  asterisk:
+    build: .
+    container_name: asterisk
+
+    ports:
+      - "5060:5060/udp"
+      - "5060:5060/tcp"
+      - "10000-10100:10000-10100/udp"
+
+
+    volumes:
+      - ./asterisk/extensions.conf:/etc/asterisk/extensions.conf
+      - ./asterisk/pjsip.conf:/etc/asterisk/pjsip.conf
+      - ./asterisk/agi-bin:/var/lib/asterisk/agi-bin
+      - ./asterisk/sounds:/var/lib/asterisk/sounds
+      - ./asterisk/logs:/var/log/asterisk
